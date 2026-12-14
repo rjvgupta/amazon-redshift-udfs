@@ -3625,5 +3625,16 @@
         "uniques": 1
       }
     ]
+  },
+  {
+    "fetched_at": "2026-12-14T00:23:40Z",
+    "paths": [
+      {
+        "path": "/rjvgupta/amazon-redshift-udfs",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 ]
