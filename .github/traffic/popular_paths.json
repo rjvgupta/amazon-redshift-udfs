@@ -4203,5 +4203,22 @@
         "uniques": 1
       }
     ]
+  },
+  {
+    "fetched_at": "2026-12-30T18:33:31Z",
+    "paths": [
+      {
+        "path": "/rjvgupta/amazon-redshift-udfs",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/rjvgupta/amazon-redshift-udfs/blob/master/contributing.md",
+        "title": "/blob/master/contributing.md",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 ]
